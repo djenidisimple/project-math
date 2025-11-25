@@ -1,0 +1,174 @@
+#MathTex{
+    font-size: 3.5vh;
+    font-weight: bold;
+    font-family: times;
+    padding: 0 .1em;
+}
+.math {
+    font-family:times;
+    padding: 0 .1em;
+    font-size: 1.2em;
+    font-style: normal;
+}
+.sup{
+    position: relative;
+    top: -1vh;
+    font-size: 2.5vh;
+    font-weight: bolder;
+    font-family: times;
+}
+.sub{
+    position: relative;
+    top: 0.5vh;
+    font-size: 2.5vh;
+    font-weight: bolder;
+    font-family: times;
+}
+.stack{
+    display:inline-block;
+    vertical-align:middle;
+}
+.sign{
+    position: relative;
+    display: block;
+    font-size: 6.5vh;
+    line-height: 3vh;
+    color: black;
+}
+.Somsub{
+    position: relative;
+    display: block;
+    text-align: center;
+    margin-top: 0.4vw;
+    font-size: 2vh;
+    top: 1.5vh;
+    font-weight: bold;
+}
+.Somsup{
+    position: relative;
+    display: block;
+    text-align: center;
+    font-size: 2vh;  
+    top: -0.5vh;
+    font-weight: bold;
+}
+.sqrt{
+    position: relative;
+    display: inline-block;
+    border-top: 2px solid black;
+    margin-left: .7em;
+    padding-left: .2em;
+    padding-right: .1em;
+}
+.sqrt:before{
+    content: "";
+    position: absolute;
+    display: inline-block;
+    left: -.65em;
+    height: 56%;
+    width: .6em;
+    border-right: 2px solid black;
+    border-bottom: 2.5px solid black;
+    transform-origin: top right;
+    transform: rotate(55deg) skew(50deg);
+}
+.frac{
+    display: inline-block;
+    margin-left: .1em;margin-right:.1em;
+    vertical-align: -64%;
+    text-align: center;
+}
+.frac > .num, .frac > .den{
+    display: inline-block;
+    padding: 0 .1em;
+}
+.frac > .fracbar {
+    display: block;
+    height: 0;
+    margin: 0;
+    border: 0;
+    border-bottom:.2em solid;
+    overflow: hidden;
+}
+.den{
+    vertical-align:top;
+}
+.fois{
+    position: relative;
+    top: 4px;
+    font-family: times;
+    font-size: 4.5vh;
+    font-weight: bold;
+}
+.plus{
+    font-family:times;
+    padding: 0 .1em;
+    font-size: 3.5vh;
+    font-style: normal;
+    font-weight: bold;
+}
+.equal{
+    position: relative;
+    top: 0.6vh;
+    font-family:times;
+    padding: 0 .1em;
+    font-size: 4vh;
+    font-style: normal;
+    font-weight: bold;
+}
+.infty{
+    position: relative;
+    padding: 0;
+    margin: 0;
+    top: 5px;
+    font-family: arial;
+    font-size: 4.5vh;
+    font-weight: bold;
+}
+.forall{
+    position: relative;
+    top: 4px;
+    font-family: arial;
+    font-size: 4.5vh;
+}
+.int{
+    display: inline-block; 
+    vertical-align: -40%;
+    position: relative;
+    text-align: left;
+}
+.int .sg{
+    position: relative;
+    top: 1vh;
+    display: inline-block;
+    font-size: 300%;
+    line-height: 1.4;
+    font-weight: bold;
+    margin-top:-.2em;
+    transform: scaleX(.8) skew(-12deg);
+  -ms-transform: scaleX(.8) skew(-10deg); /* IE 9 */
+  -webkit-transform: scaleX(.9) skew(-14deg); /* Safari and Chrome */
+  -o-transform: scaleX(.8) skew(-10deg); /* Opera */
+  -moz-transform: scaleX(.7) skew(-10deg); /* Firefox */
+}
+.int sub{
+    font-size:.8em;
+    position: absolute;
+    top: 3.4em;
+    bottom: 0;
+    left:.1em;
+    font-weight: bold;
+    line-height: 3vh;
+}
+.int sup{
+    font-size:.8em;
+    position: absolute;
+    top: -0.3em;
+    left: 1.5em;
+    font-weight: bold;
+    line-height: 3vh;
+}
+.big{
+    font-size: .15em;
+    font-weight: bold;
+}

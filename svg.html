@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning svg</title>
+    <style>
+        *{
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+        }
+    </style>
+</head>
+<body>
+    <svg>
+        <defs>
+            <linearGradient id="cl" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="40%" style="stop-color:rgba(14, 148, 220,);stop-opacity:1" />
+              <stop offset="70%" style="stop-color:rgb(30, 23, 224);stop-opacity:1" />
+            </linearGradient>
+        </defs>
+        <polygon 
+        points="250,50 400,250 100,250 55,250"
+        fill="teal"
+        />
+        <circle cx="138" cy="195" r="100" fill="blue"/>
+        <text 
+        x="90" 
+        y="210"
+        fill="white"
+        style="font-size: 50px;
+        font-family: 'Franklin Gothic Medium';
+        ">
+        Power Math
+        </text>
+    </svg>
+    <script>
+        let svg = document.querySelector("svg");
+        svg.style.width = window.innerWidth;
+        svg.style.height = window.innerHeight;
+    </script>
+</body>
+</html>

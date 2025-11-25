@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bibliothèque</title>
+    <link rel="shortcut icon" href="../icon/pile-de-livres.png" type="image/x-icon">
+    <link rel="stylesheet" href="../css/Math.css">
+    <link rel="stylesheet" href="../css/w3.css">
+    <script src="../MathJax/MathJax.js?config=TeX-AMS_CHTML"></script>
+	<script type="text/x-mathjax-config">
+	MathJax.Hub.Config({
+		tex2jax: {inlineMath: [["#","#"],["\\(","\\)"]]}
+	});
+	</script>
+</head>
+<body class="w3-teal">
+    <div class="header">
+        <!-- Screen medium -->
+        <nav class="navbar w3-hide-large w3-hide-medium fixed w3-blue" style="width: 100%;height: 52px;z-index: 5;">
+            <a href="#" class="w3-hover-black w3-round w3-button w3-animate-left w3-left w3-large w3-blue w3-margin-left" onclick="Bar()" id="menu">&#9776;</a>
+            <a href="index.html" class="w3-hover-black w3-round w3-blue w3-button w3-animate-bottom w3-left w3-large w3-margin-left">Résoudre</a>
+            <input type="text" placeholder="Search.." class="w3-input w3-margin-left w3-container" style="display: inline;width: 30%;height: 40px;margin-top: 6px;">
+        </nav>
+        <div class="w3-sidebar w3-hide-large w3-hide-medium fixed w3-bar-block w3-animate-left w3-blue" style="display:none;z-index:5;top: 52.1px;padding: 0;" id="mySidebar">
+            <a href="../index.html" class="w3-hover-black w3-round w3-bar-item w3-button">Apprendre</a>
+            <a href="#" class="w3-hover-black w3-round w3-bar-item w3-button">Algèbre</a>
+            <a href="#" class="w3-hover-black w3-round w3-bar-item w3-button">Analyse</a>
+            <a href="../Lesson/stat/index.html" class="w3-hover-black w3-round w3-bar-item w3-button">Statistique</a>
+            <a href="../bibliothèque/biblio.html" class="w3-hover-black w3-round w3-bar-item w3-button">Bibliothèque</a>
+            <a href="../apropos/apropos.html" class="w3-hover-black w3-round w3-bar-item w3-button">Apropos</a>
+        </div>
+        <!--  -->
+        <!-- Screen small -->
+        <nav class="navbar w3-top w3-hide-small w3-hide-large w3-blue fixed">
+            <a href="#" class="w3-hover-black w3-round w3-button w3-animate-left w3-left w3-margin-left w3-large w3-blue">Apprendre</a>
+            <a href="../resoudre/index.html" class="w3-hover-black w3-round w3-margin-left w3-button w3-animate-bottom w3-left w3-large w3-blue">Résoudre</a>
+            <a href="../bibliothèque/biblio.html" class="w3-hover-black w3-round w3-margin-left w3-button w3-animate-top w3-left w3-large w3-black">Bibliothèque</a>
+            <a href="../apropos/apropos.html" class="w3-hover-black w3-round w3-margin-right w3-button w3-animate-right w3-left w3-large w3-blue w3-right">Apropos</a>
+        </nav>
+        <!--  -->
+        <!-- Screen medium -->
+        <nav class="navbar w3-top w3-hide-small w3-hide-medium w3-blue fixed">
+            <a href="../index.html" class="w3-button w3-animate-left w3-left w3-xlarge w3-blue w3-margin-left w3-round w3-hover-black">Apprendre</a>
+            <a href="../resoudre/index.html" class="w3-button w3-animate-bottom w3-left w3-xlarge w3-round w3-blue w3-margin-left w3-hover-black">Résoudre</a>
+            <a href="#" class="w3-button w3-animate-top w3-left w3-xlarge w3-black w3-margin-left w3-hover-black w3-round">Bibliothèque</a>
+            <input type="text" placeholder="Search.." class="w3-input w3-animate-left w3-margin-left" style="display: inline;width: 20%;height: 52px;font-size: 20px;">
+            <a href="../apropos/apropos.html" class="w3-button w3-animate-right w3-left w3-xlarge w3-blue w3-right w3-margin-right w3-hover-black w3-round">Apropos</a>
+        </nav>
+        <!--  -->     
+    </div>
+    <div class="after-head" style="margin-top: 100px;"></div>
+    <div class="body">
+        <div class="center-blox">
+            <canvas id="canvas" class="w3-card-4 w3-green w3-round-xlarge" style="width: 100%;height: 400px;">
+            </canvas>
+        </div>
+        <div class="center-blox">
+            <div class="w3-card-4 w3-black w3-round-large center-blox w3-padding-xxlarge" style="text-align: center;width: 80%;font-size: 35px;margin-top: -400px;font-weight: bold;font-family: cursive;">
+               <div class="center-blox" style="flex-wrap: nowrap;">
+                    <div class="center-blox typewrite" style="height: 50px;">
+                        Les 7 problèmes du millenaires
+                    </div>
+                    <div class="cursor center-blox"></div>
+               </div>
+            </div>
+        </div>
+        <div class="center-blox w3-margin-top">
+            <div class="w3-card-4 w3-white w3-padding w3-round w3-animate-left" style="width: 100%;font-size: 30px;">
+                <ul>
+                    <li>
+                        <span class="show">
+                            Hypothèse de Riemann #\zeta(s)# <span class="w3-right w3-text-red" style="cursor: progress;">Non resolue</span>
+                        </span>
+                        <span class="nested">
+                            Hello words  
+                        </span>
+                    </li>
+                </ul>
+            </div>
+            <div class="w3-card-4 w3-white w3-padding w3-round w3-margin-top w3-animate-left" style="width: 100%;font-size: 30px;">
+                <ul>
+                    <li>
+                        <span class="show">
+                            P = NP<span class="w3-right w3-text-red" style="cursor: progress;">Non resolue</span>
+                        </span>
+                        <span class="nested">
+                            Hello words  
+                        </span>
+                    </li>
+                </ul>
+            </div>
+            <div class="w3-card-4 w3-white w3-padding w3-round w3-margin-top w3-animate-left" style="width: 100%;font-size: 30px;">
+                <ul>
+                    <li>
+                        <span class="show">
+                            Conjecture Poincarré <span class="w3-right w3-text-green" style="cursor: progress;">Resolue</span>
+                        </span>
+                        <span class="nested">
+                            Hello words  
+                        </span>
+                    </li>
+                </ul>
+            </div>
+            <div class="w3-card-4 w3-white w3-padding w3-round w3-margin-top w3-animate-left" style="width: 100%;font-size: 30px;">
+                <ul>
+                    <li>
+                        <span class="show">
+                            Equation de Navier-Stokes<span class="w3-right w3-text-red" style="cursor: progress;">Non resolue</span>
+                        </span>
+                        <span class="nested">
+                            Hello words  
+                        </span>
+                    </li>
+                </ul>
+            </div>
+            <div class="w3-card-4 w3-white w3-padding w3-round w3-margin-top w3-animate-right" style="width: 100%;font-size: 30px;">
+                <ul>
+                    <li>
+                        <span class="show">
+                            Conjecture de Birch et Swinnerton-Dyer<span class="w3-right w3-text-red" style="cursor: progress;">Non resolue</span>
+                        </span>
+                        <span class="nested">
+                            Hello words  
+                        </span>
+                    </li>
+                </ul>
+            </div>
+            <div class="w3-card-4 w3-white w3-padding w3-round w3-margin-top w3-animate-right" style="width: 100%;font-size: 30px;">
+                <ul>
+                    <li>
+                        <span class="show">
+                            Equations de Yang-Mills<span class="w3-right w3-text-red" style="cursor: progress;">Non resolue</span>
+                        </span>
+                        <span class="nested">
+                            Hello words  
+                        </span>
+                    </li>
+                </ul>
+            </div>
+            <div class="w3-card-4 w3-white w3-padding w3-round w3-margin-top w3-margin-top" style="width: 100%;font-size: 30px;">
+                <ul>
+                    <li>
+                        <span class="show">
+                            Conjecture de Hodge<span class="w3-right w3-text-red" style="cursor: progress;">Non resolue</span>
+                        </span>
+                        <span class="nested">
+                            Hello words  
+                        </span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <footer class="w3-white">
+        <div class="center">
+            <div class="w3-card-4 center w3-white w3-round-large" style="width: 250px;font-size: 20px;padding: 10px;">
+                <ul style="margin: 0;padding: 0;text-align: left;text-indent: 10px;">
+                    <li>Framework:</li>
+                    <li>CSS: bootstrap</li>
+                    <li>JS: MathTex</li>
+                </ul>
+            </div>
+            <div class="w3-card-4 center w3-white w3-round-large" style="width: 250px;font-size: 20px;padding: 10px;">
+                    <ul style="margin: 0;padding: 0;text-align: left;text-indent: 10px;">
+                        <li>Aide:</li>
+                        <li>W3School</li>
+                        <li>Bootstrap Doc</li>
+                        <li>MDN</li>
+                    </ul>
+            </div>  
+            <div class="w3-card-4 center w3-white  w3-round-large" style="width: 250px;font-size: 18px;padding: 10px;">
+                    <ul style="margin: 0;padding: 0;text-align: left;text-indent: 10px;">
+                        <li>Contact:</li>
+                        <li>Tel:</li>
+                        <li>+261 38 94 708 84</li>
+                        <li>Email:</li>
+                        <li>djenidigauss@gmail.com</li>
+                    </ul>
+            </div>
+        </div>
+        <div class="center" style="color: white;font-size: 18px;text-shadow: 2px 4px 2px rgb(3, 14, 76);">
+            FuturMath nous donne de l'aide pour s'améliorer en mathématique.<br/>
+            CopyRight©2024 All Right Reserved.
+        </div>
+    </footer>
+    <script src="../js/resoudre.js">
+    </script>
+    <script src="../js/animation.js"></script>
+    <script src="../js/MathTex.js"></script>
+</body>
+</html>

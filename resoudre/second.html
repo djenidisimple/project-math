@@ -1,0 +1,145 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Second</title>
+    <link rel="stylesheet" href="../css/Math.css">
+    <link rel="stylesheet" href="../css/w3.css">
+    <link rel="shortcut icon" href="../icon/graduation-cap.png" type="image/x-icon">
+    <script src="../MathJax/MathJax.js?config=TeX-AMS_CHTML"></script>
+	<script type="text/x-mathjax-config">
+	MathJax.Hub.Config({
+		tex2jax: {inlineMath: [["#","#"],["\\(","\\)"]]}
+	});
+	</script>
+</head>
+<body class="w3-blue">
+    <div class="header">
+
+        <!-- Screen medium -->
+        <nav class="navbar w3-hide-large w3-hide-medium fixed w3-blue" style="width: 100%;height: 52px;z-index: 5;">
+            <a href="#" class="w3-button w3-animate-left w3-left w3-large w3-blue w3-margin-left w3-round" onclick="Bar()" id="menu">&#9776;</a>
+            <a href="resoudre/index.html" class="w3-button w3-animate-bottom w3-left w3-large w3-black w3-margin-left w3-round">Résoudre</a>
+            <input type="text" placeholder="Search.." class="w3-input inline w3-margin-left w3-container" style="display: inline;width: 30%;height: 40px;margin-top: 6px;">
+        </nav>
+        <div class="w3-sidebar w3-hide-large w3-hide-medium fixed w3-bar-block w3-animate-left w3-blue" style="display:none;z-index:5;top: 52.1px;padding: 0;" id="mySidebar">
+            <a href="../index.html" class="w3-bar-item w3-button">Apprendre</a>
+            <a href="#" class="w3-bar-item w3-button">Algèbre</a>
+            <a href="#" class="w3-bar-item w3-button">Analyse</a>
+            <a href="../Lesson/stat/index.html" class="w3-bar-item w3-button">Statistique</a>
+            <a href="../apropos/apropos.html" class="w3-bar-item w3-button">Apropos</a>
+        </div>
+        <!--  -->
+        <!-- Screen small -->
+        <nav class="navbar w3-top w3-hide-small w3-hide-large w3-blue fixed">
+            <a href="../index.html" class="w3-button w3-animate-left w3-left w3-margin-left w3-large w3-blue w3-round">Apprendre</a>
+            <a href="resoudre/index.html" class="w3-button w3-animate-bottom w3-left w3-margin-left w3-large w3-black w3-round">Résoudre</a>
+            <input type="text" placeholder="Search.." class="w3-input dp-inline w3-animate-left w3-margin-left" style="display: inline;width: 20%;height: 40px;font-size: 20px;margin-top: 7px;">
+            <a href="../apropos/apropos.html" class="w3-button w3-animate-right w3-large w3-blue w3-right w3-margin-right">Apropos</a>
+        </nav>
+        <!--  -->
+        <!-- Screen medium -->
+        <nav class="navbar w3-top w3-hide-small w3-hide-medium w3-blue fixed">
+            <a href="../index.html" class="w3-button w3-animate-left w3-left w3-xlarge w3-blue w3-round w3-margin-left w3-hover-black">Apprendre</a>
+            <a href="resoudre/index.html" class="w3-button w3-animate-bottom w3-left w3-xlarge w3-blue w3-round w3-hover-black w3-margin-left w3-black">Résoudre</a>
+            <a href="../bibliothèque/biblio.html" class="w3-button w3-animate-top w3-left w3-xlarge w3-blue w3-round w3-hover-black w3-margin-left">Bibliothèque</a>
+            
+            <input type="text" placeholder="Search.." class="w3-input dp-inline w3-animate-left w3-margin-left" style="display: inline;width: 20%;height: 52px;font-size: 20px;">
+            <a href="../apropos/apropos.html" class="w3-button w3-animate-right w3-xlarge w3-blue w3-right w3-margin-right w3-round w3-hover-black">Apropos</a>
+        </nav>
+        <!--  -->
+       
+    </div>
+    <div class="design"></div>
+    <div class="body">
+
+        <div class="w3-container w3-padding-32">
+            
+            <div class="center">
+                <h1 style="text-align: center;">Resolution du second degré</h1>
+            </div>
+            
+            <div style="font-size: 18px;">
+                
+                <div class="center">
+                    
+                    <form class="w3-yellow w3-padding-large w3-white w3-animate-bottom" style="width: 450px;margin-left: 15px;border-radius: 8px;font-size: 20px;box-shadow: 2px 6px 10px black;">
+                    
+                        Nombre: <br>
+                    
+                        <div class="center-blox">
+                            a:<input type="text" id="a" class="input-value w3-input" style="width: 25%;border-bottom: 4px solid sienna;">
+                            b:<input type="text" id="b" class="input-value w3-input" style="width: 25%;border-bottom: 4px solid sienna;">
+                            c:<input type="text" id="c" class="input-value w3-input" style="width: 25%;border-bottom: 4px solid sienna;">
+                        </div>
+                    
+                        <button onclick="secondR()" type="button" class="w3-btn w3-text-white w3-round w3-right w3-hover-black" style="background-color: steelblue;">résoudre</button>
+                    
+                    </form>
+                
+                </div>
+                
+                <div class="center w3-margin-top">
+                
+                    <div class="w3-card-4 w3-black" style="width: 450px;height: 380px;border-radius: 8px;">
+                
+                        <div class="w3-container w3-margin-top">
+                
+                            Résultat :
+                
+                        </div>
+                
+                        <div id="eto_izy" class="w3-card w3-padding-large resultat" style="width: 450px;height: 300px;font-size: 15px;">
+                
+                            Ici le résultat!
+                
+                        </div>
+                    <!-- <div class="w3-card w3-round" style="width: 350px;height: 50px;margin-top: 10px;text-align: center;line-height: 45px;" id="merci"></div>
+                    </div> -->
+                    
+                    </div>
+                
+                </div>
+            
+            </div>
+        
+        </div>
+    
+    </div>
+    <footer class="w3-white">
+        <div class="center">
+            <div class="w3-card-4 center w3-white w3-round-large" style="width: 250px;font-size: 20px;padding: 10px;">
+                <ul style="margin: 0;padding: 0;text-align: left;text-indent: 10px;">
+                    <li>Framework:</li>
+                    <li>CSS: bootstrap</li>
+                    <li>JS: MathTex</li>
+                </ul>
+            </div>
+            <div class="w3-card-4 center w3-white w3-round-large" style="width: 250px;font-size: 20px;padding: 10px;">
+                    <ul style="margin: 0;padding: 0;text-align: left;text-indent: 10px;">
+                        <li>Aide:</li>
+                        <li>W3School</li>
+                        <li>Bootstrap Doc</li>
+                        <li>MDN</li>
+                    </ul>
+            </div>  
+            <div class="w3-card-4 center w3-white  w3-round-large" style="width: 250px;font-size: 18px;padding: 10px;">
+                    <ul style="margin: 0;padding: 0;text-align: left;text-indent: 10px;">
+                        <li>Contact:</li>
+                        <li>Tel:</li>
+                        <li>+261 38 94 708 84</li>
+                        <li>Email:</li>
+                        <li>djenidigauss@gmail.com</li>
+                    </ul>
+            </div>
+        </div>
+        <div class="center" style="color: white;font-size: 18px;text-shadow: 2px 4px 2px rgb(3, 14, 76);">
+            FuturMath nous donne de l'aide pour s'améliorer en mathématique.<br/>
+            CopyRight©2024 All Right Reserved.
+        </div>
+    </footer>
+    <script src="../js/resoudre.js">
+    </script>
+    <script src="../js/MathTex.js"></script>
+</body>
+</html>

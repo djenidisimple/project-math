@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapitre 1</title>
+    <link rel="stylesheet" href="../../../css/Math.css">
+    <link rel="stylesheet" href="../../../css/w3.css">
+    <link rel="shortcut icon" href="../../../icon/mathematics.png" type="image/x-icon">
+    <script src="../../../MathJax\MathJax.js?config=TeX-AMS_CHTML"></script>
+	<script type="text/x-mathjax-config">
+	MathJax.Hub.Config({
+		tex2jax: {inlineMath: [["#","#"],["\\(","\\)"]]}
+	});
+	</script>
+</head>
+<body class="w3-teal">
+    <div class="header">
+
+        <!-- Screen medium -->
+        <nav class="navbar w3-hide-large w3-hide-medium fixed w3-blue" style="width: 100%;height: 52px;z-index: 5;">
+            <a href="#" class="w3-hover-black w3-round w3-button w3-animate-left w3-left w3-large w3-blue w3-margin-left" onclick="Bar()" id="menu">&#9776;</a>
+            <a href="../../../resoudre/index.html" class="w3-hover-black w3-round w3-margin-left w3-button w3-animate-bottom w3-left w3-large w3-blue">Résoudre</a>
+            <input type="text" placeholder="Search.." class="w3-input inline w3-margin-left w3-container" style="display: inline;width: 30%;height: 40px;margin-top: 6px;">
+        </nav>
+        <div class="w3-sidebar w3-hide-large w3-hide-medium fixed w3-bar-block w3-animate-left w3-blue" style="display:none;z-index:5;top: 52.1px;padding: 0;" id="mySidebar">
+            <a href="../../../index.html" class="w3-hover-black w3-round w3-bar-item w3-button">Apprendre</a>
+            <a href="#" class="w3-hover-black w3-round w3-bar-item w3-button">Algèbre</a>
+            <a href="#" class="w3-hover-black w3-round w3-bar-item w3-button">Analyse</a>
+            <a href="../index.html" class="w3-hover-black w3-round w3-bar-item w3-button">Statistique</a>
+            <a href="../../../bibliothèque/biblio.html" class="w3-hover-black w3-round w3-bar-item w3-button">Bibliothèque</a>
+            <a href="../../../apropos/apropos.html" class="w3-hover-black w3-round w3-bar-item w3-button">Apropos</a>
+        </div>
+        <!--  -->
+        <!-- Screen small -->
+        <nav class="navbar w3-top w3-hide-small w3-hide-large w3-blue fixed">
+            <a href="../index.html" class="w3-button w3-animate-left w3-left w3-margin-left w3-large w3-red">Apprendre</a>
+            <a href="../../../resoudre/index.html" class="w3-button w3-animate-bottom w3-left w3-large w3-blue">Résoudre</a>
+            <input type="text" placeholder="Search.." class="w3-input dp-inline w3-animate-left w3-margin-left" style="display: inline;width: 20%;height: 40px;font-size: 20px;margin-top: 7px;">
+            <a href="../../../apropos/apropos.html" class="w3-button w3-animate-right w3-large w3-blue w3-right w3-margin-right">Apropos</a>
+        </nav>
+        <!--  -->
+        <!-- Screen medium -->
+        <nav class="navbar w3-top w3-hide-small w3-hide-medium w3-blue fixed">
+            <a href="../index.html" class="w3-button w3-animate-left w3-left w3-xlarge w3-black w3-round w3-margin-left w3-hover-black">Apprendre</a>
+            <a href="../../../resoudre/index.html" class="w3-button w3-animate-bottom w3-left w3-xlarge w3-blue w3-round w3-hover-black w3-margin-left">Résoudre</a>
+            <a href="../../../bibliothèque/biblio.html" class="w3-button w3-animate-top w3-left w3-xlarge w3-blue w3-round w3-hover-black w3-margin-left">Bibliothèque</a>
+            
+            <input type="text" placeholder="Search.." class="w3-input dp-inline w3-animate-left w3-margin-left" style="display: inline;width: 20%;height: 52px;font-size: 20px;">
+            <a href="../../../apropos/apropos.html" class="w3-button w3-animate-right w3-xlarge w3-blue w3-right w3-margin-right w3-round w3-hover-black">Apropos</a>
+        </nav>
+        <!--  -->
+       
+    </div>
+    <div class="design"></div>
+    <!-- Body -->
+    <div class="body">
+        <div class="center">
+            <h1 class="w3-card w3-padding w3-black w3-round-large">
+                Chapitre 1: Introduction générale et rappel des mathématiques de base
+            </h1>
+        </div>
+        <div class="w3-container body">
+            <div class="w3-text-lime w3-xlarge">
+                <ins>Introduction générale</ins>
+            </div>
+            <div class="w3-card w3-panel w3-leftbar w3-border-blue w3-pale-red w3-animate-right w3-large" style="font-family: cursive;">
+                <p class="space">
+                    Parmi de grand nombre de définition de la <span style="color: red;">statistique descriptive</span> que l’on peut 
+        rencontrer nous retiendrons celle donnée <br>par<span style="color: green;"> Gérard Calot</span> : <br><q>La statistique est une méthode qui vise 
+            à la description quantitative des ensembles nombreux</q>.<br>C’est une méthode et non une théorie, dont 
+        le but est de décrire des réalités mesurées, en réunissant des données chiffrées qui permettront de 
+        résumés graphiquement et de façon numérique les phénomènes observés. 
+        
+                </p>
+                <p class="space">
+                    Initialement appliquée à des domaines bien particuliers tels que l’économie et la 
+    démographie, elle voit son champ d’action s’élargir considérablement. On utilise aujourd’hui la 
+    statistique descriptive en :
+                    <ul class="liste w3-text-teal">
+                        <li class="liste-li">biologie : médecine, génétique…</li>
+                        <li class="liste-li">gestion, production industrielle (organisation du travail, contrôle de la qualité,…)</li>
+                        <li class="liste-li">sociologie (sondage d’opinion…)</li>
+                        <li class="liste-li">Sciences physiques</li>
+                        <li class="liste-li">Informatique </li>
+                    </ul>   
+                </p>
+                <p class="space">
+                    Comme on peut le voir, le recueil de statistique est devenu une activité indispensable 
+    à bien des secteurs des sociétés d’aujourd’hui. Il est vrai que l’essor de la statistique est en partie lié 
+    à la puissance toujours grandissante des outils de calculs (que ce soit les micro-ordinateurs 
+    scientifiques ou les super calculateurs scientifique, ….) et on voit paraître grâce à eux, un grand 
+    nombre de publication statistique dans tous les domaines cités ci-dessus que chaque spécialiste doit 
+    pouvoir consulter et interpréter. 
+                </p>
+                <p class="space">
+                    La statistique descriptive est devenu un élément non négligeable de la culture 
+    générale que nous allons exposer dans la suite précédé de quelques rappels mathématique de base. 
+                </p>
+            </div>
+            <div class="w3-text-lime w3-xlarge">
+                <ins>Rappels Mathématique</ins>
+            </div>
+            <div class="sousTitre">La notation indicée e le symbole #\sum#</div>
+            <div class="w3-card w3-panel w3-leftbar w3-border-black w3-large w3-pale-red w3-round w3-animate-left" style="font-family: cursive;">
+                <p class="space">
+                    On utilise dans notre cours le symbole de sommation #\sum#. Son utilisation a pour but 
+    de simplifier l’écriture d’additions portant sur un grand nombre de valeurs. Ces dernières seront 
+    souvent représentées sous forme de séries indicées. 
+    Exemple Supposons que l’on veuille calculer la somme des n premiers nombre impairs jusqu’à 25 
+    inclus. Elle vaut : <br>
+                    <span class="space" style="font-family: times;">
+                        <i>#S = 1 + 3 + 5 + 7 + 9 + …+ 23 + 25#</i>
+                    </span> 
+                </p>
+                <p class="space">
+                    Cette notation est lourde et peu rigoureuse, aussi va-t-on la remplacer en remarquant d’abord qu’un 
+    nombre impair s’écrit sous la forme #2p + 1#
+                </p>
+                <p>
+                    ##
+                    \begin{eqnarray}
+                        1 &=& 2.0 + 1 &(p&=&0)& \\
+                        3 &=& 2.1 + 1 &(p&=&1)& \\
+                        5 &=& 2 2 + 1 &(p&=&2)& \\
+                        25 &=& 2.12 + 1 &(p&=&12)& \\
+                    \end{eqnarray}
+                    ##
+                </p>
+                <p>
+                    Donc #S = 1 + (2+1) + (2.2 + 1) + … +(2.12 + 1)# 
+                </p>
+                <p>
+                    On introduit le symbole #\Sigma# comme suit :
+                </p>
+                <p>
+                    #s=\sum^{12}_{p=0}#
+                </p>
+            </div>
+        </div>
+    </div>
+    <!-- -->
+     <!--Pagination-->
+     <div class="w3-container w3-center w3-margin-top">
+        <div class="w3-bar w3-round w3-black">
+            <a href="../index.html" class="w3-button w3-round">&#10094;</a>
+            <a href="../../index.html" class="w3-button w3-red w3-round">1</a>
+            <a href="lesson/1.html" class="w3-button">2</a>
+            <a href="lesson/2.html" class="w3-button">3</a>
+            <a href="lesson/3.html" class="w3-button">4</a>
+            <a href="lesson/1.html" class="w3-button">&#10095;</a>
+        </div>
+    </div>
+    <!-- -->
+    <footer class="w3-white">
+        <div class="center">
+            <div class="w3-card-4 center w3-white w3-round-large" style="width: 250px;font-size: 20px;padding: 10px;">
+                <ul style="margin: 0;padding: 0;text-align: left;text-indent: 10px;">
+                    <li>Framework:</li>
+                    <li>CSS: bootstrap</li>
+                    <li>JS: MathTex</li>
+                </ul>
+            </div>
+            <div class="w3-card-4 center w3-white w3-round-large" style="width: 250px;font-size: 20px;padding: 10px;">
+                    <ul style="margin: 0;padding: 0;text-align: left;text-indent: 10px;">
+                        <li>Aide:</li>
+                        <li>W3School</li>
+                        <li>Bootstrap Doc</li>
+                        <li>MDN</li>
+                    </ul>
+            </div>  
+            <div class="w3-card-4 center w3-white  w3-round-large" style="width: 250px;font-size: 18px;padding: 10px;">
+                    <ul style="margin: 0;padding: 0;text-align: left;text-indent: 10px;">
+                        <li>Contact:</li>
+                        <li>Tel:</li>
+                        <li>+261 38 94 708 84</li>
+                        <li>Email:</li>
+                        <li>djenidigauss@gmail.com</li>
+                    </ul>
+            </div>
+        </div>
+        <div class="center" style="color: white;font-size: 18px;text-shadow: 2px 4px 2px rgb(3, 14, 76);">
+            FuturMath nous donne de l'aide pour s'améliorer en mathématique.<br/>
+            CopyRight©2024 All Right Reserved.
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Dérivé</title>
+</head>
+<body>
+    <script>
+     function pow(s){
+         let result;
+         result="<sup>"+s+"</sup>";
+         return result;
+        }
+     function derivPoly(c,a,p){
+            let result,cal,aff;
+ aff=c+a+pow(p);
+            if(p==0 || p==1){
+ result = "("+aff+")"+pow("("+1+")")+"="+c;
+            }else if(p>1){
+     cal=c*p+a+pow(p-1);
+ result = "("+aff+")"+pow("("+1+")")+"="+cal;
+            }
+       document.write(result);
+     } 
+        derivPoly(9,"x",2);
+        
+    </script>
+    &radic6;
+</body>
+</html>

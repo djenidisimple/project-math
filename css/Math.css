@@ -1,0 +1,405 @@
+.w3-input{
+    outline: none;
+    color: #050505;
+    font-size: 20px;
+}
+.w3-input:focus {
+    border-bottom: 4px solid green;
+}
+.cours{
+    width: 100%;
+    background: rgb(12, 12, 13);
+    border-radius: 5px;
+    padding: 25px;
+    overflow-x: scroll;
+    overflow-y: none;
+    -ms-text-overflow-style: none;
+}
+.blue{
+    --color: dodgerblue;
+    --cl: blue;
+}
+.red{
+    --color: rgb(247, 34, 34);
+    --cl: rgb(195, 0, 0);
+}
+.yellow{
+    --color: rgb(169, 169, 42);
+    --cl: rgb(84, 63, 4);
+}
+.dispo{
+    border-bottom: 8px solid var(--cl);
+    animation: anime-border 5s;
+}
+.blox{
+    display: inline-block;
+    width: 165px;
+    height: 170px;
+    margin: 5px;
+    text-align: center;
+    font-size: 25px;
+    line-height: 150px;
+    box-shadow: 2px 4px 15px white;
+    background: var(--color);
+    border-radius: 5px;
+    cursor: pointer;
+}
+.bar{
+    overflow-x: scroll;
+    overflow-y: none;
+    text-wrap: nowrap;
+    -ms-text-overflow-style: none;
+}
+.bar::-webkit-scrollbar{
+    display: none;
+}
+.cours::-webkit-scrollbar{
+    display: none;
+}
+.logo{
+    width: 100px;
+    height: 52px;
+    background: url('src/logo.png') center no-repeat;
+    background-size: 180%;
+}
+.design{
+    width: 100%;
+    height: 350px;
+    background: url("../src/font.PNG") center no-repeat;
+    clip-path: polygon(0% 0%,100% 0, 100% 50%,50% 360%,0 50%);
+}
+.navbar{
+    width: 100%;
+    box-shadow: 1px 5px 15px rgb(54, 53, 53);
+}
+.navbar a,.w3-input{
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+.fixed{
+    position: fixed;
+    top: 0;
+}
+.center-blox {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    flex-wrap: wrap;
+}
+.bottom-right-blox {
+    display: flex;
+    justify-content: right;
+    align-items: end;
+    height: 100%;
+    flex-wrap: wrap;
+}
+.center{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    cursor: pointer;
+}
+.center > div {
+    margin-left: 15px;
+    margin-bottom: 5px;
+}
+.fixedDown{
+    display: flex;
+    flex-wrap: wrap;
+    align-content: flex-end;
+}
+.align{
+    display: flex;
+    flex-wrap: wrap;
+}
+.body{
+    width: 100%;
+    padding: 25px;
+}
+ul{
+    list-style-type: none;
+    cursor: pointer;
+}
+p{
+    color: rgb(8, 8, 8);
+} 
+.show {
+   cursor: pointer;
+   -webkit-user-select: none; /* Safari 3.1+ */
+   -moz-user-select: none; /* Firefox 2+ */
+   -ms-user-select: none; /* IE 10+ */
+   user-select: none;
+}
+  
+.show::before {
+    content: "\25B6";
+    color: black;
+    display: inline-block;
+    margin-right: 7px;
+}
+
+.show-down::before {
+    -ms-transform: rotate(90deg); /* IE 9 */
+    -webkit-transform: rotate(90deg); /* Safari */
+    transform: rotate(90deg);
+    content: "\25B7";
+    color: black;  
+} 
+.cov{
+    width: 600px;
+    height: 240px;
+    background: url(../src/profile.PNG) center no-repeat;
+    background-size: 310%;
+    clip-path: polygon(50% -5%, 150% 100%, -50% 100%);
+    border-radius: 12px;
+}
+.cursor{
+    position: relative;
+    display: inline;
+    width: 5px;
+    height: 56px;
+    border-radius: 2px;
+    animation: write 1s infinite;
+    background-color: #fff5f5;
+}
+.typewrite{
+    display: flex;
+    justify-content: flex-start;
+}
+.typewrite{
+    position: relative;
+    font-family: IBM Plex Mono,monospace;
+    overflow: hidden;
+    animation: typing 12s steps(50) infinite;
+    white-space: nowrap;
+    animation-play-state: running;
+}
+@keyframes clearText {
+    from{width: 100%;}
+    to{width: 0;}
+}
+@keyframes typing {
+    from{width: 0;}
+    to{width: 100%;}
+}
+@keyframes write {
+    0%{
+        background-color: #fff5f5;
+    }
+    49%{
+        background: #fff5f5;
+    }
+    50%{
+        background: transparent;
+    }
+    99%{
+        background-color: transparent;
+    }
+    100%{
+        background-color: #fff5f5;
+    }
+}
+.profile{
+    cursor: pointer;
+    width: 215px;
+    height: 215px;
+    border: 4px solid white;
+    border-radius: 100%;
+    background: url(../src/3d-portrait-businessman.jpg) center no-repeat;
+    background-size: 100%;
+    box-shadow: 4px 2px 20px black;
+}
+.profile:hover{
+    background-size: 150%;
+}
+.nested {
+    display: none;
+}
+  
+  .active {
+    display: block;
+  }
+h1{
+    color: white;
+    text-shadow: 2px 2px 5px gray;
+}
+.space{
+    text-indent: 100px;
+}
+.showResult {
+   width: 450px;
+    height: 250px;
+    padding: 15px;
+    margin-top: 15px;
+    background: rgb(27, 26, 26);
+    color: white;
+    text-align: left;
+}
+.resultat {
+    color: white;
+    margin-top: 20px;
+    box-sizing: border-box;
+    overflow-y: visible;
+    overflow-x: hidden;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.img{
+    width: 100%;
+    height: 200px;
+}
+.img:hover{
+    background-size: 100%;
+}
+.description {
+    height: 80px;
+    background: white;
+    text-align: justify;
+    padding: 5px 35px 55px 25px;
+    margin-bottom: -20px;
+    background: dodgerblue;
+}
+.li{
+    color: black;
+}
+.li:hover{
+    color: white;
+}
+/* width */
+::-webkit-scrollbar {
+    width: 10px;
+}
+  
+/* Track */
+::-webkit-scrollbar-track {
+    background: #fff5f5; 
+}
+   
+/* Handle */
+::-webkit-scrollbar-thumb {
+    background: #1e1e1e; 
+}
+  
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+    background: #6d6a6a;    
+}   
+footer{
+    box-sizing: border-box;
+    height: auto;
+    padding: 20px;
+    background: linear-gradient(to bottom, rgb(17, 167, 201,0.5),rgba(7, 8, 10, 1)),
+    url('../src/1.jpg') center repeat-x;
+    background-size: 12%;
+    color: black;
+}
+.liste{
+    list-style-type: circle;
+    list-style-position: inside;
+}
+.columns{
+    text-align: center;
+    float: left;
+    columns: 20px 2;
+    padding-bottom: 15px;
+}
+/**
+*extra small devices (portrait phones,less than 576px)
+*/
+@media (max-width: 575.98px) {
+    [class *= "btnMenu"] {
+        border: none;
+        height: 20px;
+        margin-left: 200px;
+        margin-right: 200px;
+        margin-bottom: 20px;
+        background: transparent;
+        padding: 20px;
+        font-size: 18px;
+        color: white;
+        font-family: comic sans ms;
+        line-height: 2px;
+        border-radius: 5px;
+    }
+    [class *= "btnMenu"]:hover {
+        background: green;
+    }
+}
+/*Small devices (landscape phones,576px and up)*/
+@media (min-width: 576px) and (max-width: 767.98px) {
+    [class *= "btnMenu"] {
+        border: none;
+        height: 20px;
+        margin-left: 20px;
+        margin-right: 20px;
+        margin-bottom: 5px;
+        background: transparent;
+        padding: 20px;
+        color: white;
+        font-family: comic sans ms;
+        line-height: 5px;
+        border-radius: 5px;
+    }
+    [class *= "btnMenu"]:hover {
+       background: rgb(3, 2, 1);
+    }
+}
+/*Medium devices (tablets,768px and up*/
+@media (min-width: 768px) and (max-width: 991.98px) {
+    [class *= "btnMenu"] {
+        border: none;
+        height: 20px;
+        margin-left: 20px;
+        margin-right: 20px;
+        margin-bottom: 10px;
+        background: transparent;
+        padding: 20px;
+        color: white;
+        font-family: comic sans ms;
+        line-height: 5px;
+        border-radius: 5px;
+    }
+    [class *= "btnMenu"]:hover {
+       background: rgb(128, 99, 71);
+    }
+}
+/*Large devices (desktop, 992px and up)*/
+@media (min-width: 992px) and (max-width: 1199.98px) {
+    [class *= "btnMenu"] {
+        border: none;
+        height: 20px;
+        margin-left: 20px;
+        margin-right: 20px;
+        margin-bottom: 10px;
+        background: transparent;
+        padding: 20px;
+        color: white;
+        font-family: comic sans ms;
+        line-height: 5px;
+        border-radius: 5px;
+    }
+    [class *= "btnMenu"]:hover {
+       background: rgb(192, 136, 84);
+    }
+}
+/*Extra large devices (large desktops, 1200px and up)*/
+@media (min-width: 1200px) {
+    [class *= "btnMenu"] {
+        border: none;
+        height: 20px;
+        margin-left: 20px;
+        margin-right: 20px;
+        margin-bottom: 10px;
+        background: transparent;
+        padding: 20px;
+        color: white;
+        font-family: comic sans ms;
+        line-height: 5px;
+        border-radius: 5px;
+    }
+    [class *= "btnMenu"]:hover {
+       background: rgb(128, 99, 71);
+    }
+}
